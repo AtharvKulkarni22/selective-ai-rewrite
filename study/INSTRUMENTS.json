@@ -1,0 +1,9 @@
+{
+  "evidence_type": "AI-simulated participant (course-approved); not human observations",
+  "sus": {"scale": "1 strongly disagree to 5 strongly agree", "items": ["I think that I would like to use this system frequently.", "I found the system unnecessarily complex.", "I thought the system was easy to use.", "I think that I would need the support of a technical person to be able to use this system.", "I found the various functions in this system were well integrated.", "I thought there was too much inconsistency in this system.", "I would imagine that most people would learn to use this system very quickly.", "I found the system very cumbersome to use.", "I felt very confident using the system.", "I needed to learn a lot of things before I could get going with this system."]},
+  "editing_rubric": ["Editing scope clarity", "Readability of AI changes", "Control over suggestions", "Support for detecting factual errors", "Ease of recovery", "Overall ease of interaction"],
+  "nonvisual_rubric": ["Clarity of spoken feedback", "Ease of nonvisual navigation", "Understanding of AI changes without sight", "Control over edits without sight", "Error recovery without sight"],
+  "rubric_anchors": {"1":"Could not complete or understand", "2":"Major difficulty or substantial help", "3":"Completed with uncertainty or effort", "4":"Minor difficulty", "5":"Independent completion with clear understanding"},
+  "seq": {"question":"Overall, how difficult or easy was this task?", "scale":"1 very difficult to 7 very easy"},
+  "interview": ["What was easiest, and why?", "What was confusing or difficult? Give a specific example.", "Were you sure which text would change?", "How did preview, warnings, suggestion editing or history affect your decisions?", "For nonvisual tasks, which spoken instructions and commands were helpful or missing?", "What would you improve, and why?"]
+}

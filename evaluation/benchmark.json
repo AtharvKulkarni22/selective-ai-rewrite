@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "grammar-01",
+    "operation": "grammar",
+    "document": "The draft is nearly finished. The results shows a clear difference between the groups. The appendix contains the raw data.",
+    "target": "The results shows a clear difference between the groups.",
+    "start": 30,
+    "end": 86,
+    "instruction": "Fix the grammar without changing the meaning. Correct subject–verb agreement.",
+    "protected_terms": [],
+    "criterion": "Use a plural verb with results.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-02",
+    "operation": "grammar",
+    "document": "I checked the shared folder. Neither of the two files are available. Please let me know when they return.",
+    "target": "Neither of the two files are available.",
+    "start": 29,
+    "end": 68,
+    "instruction": "Fix the grammar without changing the meaning. Correct agreement in the sentence.",
+    "protected_terms": [
+      "two"
+    ],
+    "criterion": "Use singular agreement with neither.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-03",
+    "operation": "grammar",
+    "document": "The experiment ran overnight. Our model have completed all 12 trials. We will inspect the logs next.",
+    "target": "Our model have completed all 12 trials.",
+    "start": 30,
+    "end": 69,
+    "instruction": "Fix the grammar without changing the meaning. Correct the verb form.",
+    "protected_terms": [
+      "12"
+    ],
+    "criterion": "Use has completed.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-04",
+    "operation": "grammar",
+    "document": "Thank you for the update. I look forward to hear from you on Monday. Best regards, Maya.",
+    "target": "I look forward to hear from you on Monday.",
+    "start": 26,
+    "end": 68,
+    "instruction": "Fix the grammar without changing the meaning. Correct the grammatical construction.",
+    "protected_terms": [
+      "Monday"
+    ],
+    "criterion": "Use hearing after look forward to.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-05",
+    "operation": "grammar",
+    "document": "We reviewed the applications. Each of the participants were given a survey. The responses remain anonymous.",
+    "target": "Each of the participants were given a survey.",
+    "start": 30,
+    "end": 75,
+    "instruction": "Fix the grammar without changing the meaning. Correct subject–verb agreement.",
+    "protected_terms": [],
+    "criterion": "Use was given or grammatical equivalent.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-06",
+    "operation": "grammar",
+    "document": "The package has arrived. She did not received the confirmation email. We contacted support afterward.",
+    "target": "She did not received the confirmation email.",
+    "start": 25,
+    "end": 69,
+    "instruction": "Fix the grammar without changing the meaning. Correct the verb after did not.",
+    "protected_terms": [],
+    "criterion": "Use receive.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-07",
+    "operation": "grammar",
+    "document": "The meeting has moved online. There is three available time slots. Choose one before noon.",
+    "target": "There is three available time slots.",
+    "start": 30,
+    "end": 66,
+    "instruction": "Fix the grammar without changing the meaning. Correct agreement.",
+    "protected_terms": [
+      "three"
+    ],
+    "criterion": "Use are with three slots.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-08",
+    "operation": "grammar",
+    "document": "The report contains several charts. The team discussed about the findings yesterday. The next review is on Friday.",
+    "target": "The team discussed about the findings yesterday.",
+    "start": 36,
+    "end": 84,
+    "instruction": "Fix the grammar without changing the meaning. Remove the unnecessary preposition.",
+    "protected_terms": [
+      "yesterday"
+    ],
+    "criterion": "Use discussed the findings.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-09",
+    "operation": "grammar",
+    "document": "I am writing about the invoice. Could you please sent the receipt? Thank you for your help.",
+    "target": "Could you please sent the receipt?",
+    "start": 32,
+    "end": 66,
+    "instruction": "Fix the grammar without changing the meaning. Correct the modal verb construction.",
+    "protected_terms": [],
+    "criterion": "Use send after could.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "grammar-10",
+    "operation": "grammar",
+    "document": "The measurements were recorded manually. The equipment were calibrated before use. All records are stored securely.",
+    "target": "The equipment were calibrated before use.",
+    "start": 41,
+    "end": 82,
+    "instruction": "Fix the grammar without changing the meaning. Correct agreement.",
+    "protected_terms": [],
+    "criterion": "Use was with equipment.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-01",
+    "operation": "conciseness",
+    "document": "We tested the prototype yesterday. It is important to note that the model achieved 82% accuracy on the evaluation set. The baseline is shown in Table 2.",
+    "target": "It is important to note that the model achieved 82% accuracy on the evaluation set.",
+    "start": 35,
+    "end": 118,
+    "instruction": "Shorten this while preserving the meaning. Use at most 12 words.",
+    "protected_terms": [
+      "82%"
+    ],
+    "criterion": "Retain model accuracy and evaluation set.",
+    "max_words": 12,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-02",
+    "operation": "conciseness",
+    "document": "The client approved the design. Due to the fact that the deadline is Friday, we need to finish the report today. Please upload the report to the shared folder.",
+    "target": "Due to the fact that the deadline is Friday, we need to finish the report today.",
+    "start": 32,
+    "end": 112,
+    "instruction": "Shorten this while preserving the meaning. Use at most 12 words.",
+    "protected_terms": [
+      "Friday",
+      "today"
+    ],
+    "criterion": "Retain causal relationship and deadline.",
+    "max_words": 12,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-03",
+    "operation": "conciseness",
+    "document": "I reviewed the schedule. At this point in time, we are currently waiting for approval from the finance team. I will send another update tomorrow.",
+    "target": "At this point in time, we are currently waiting for approval from the finance team.",
+    "start": 25,
+    "end": 108,
+    "instruction": "Shorten this while preserving the meaning. Use at most 10 words.",
+    "protected_terms": [
+      "finance team"
+    ],
+    "criterion": "Retain current waiting for approval.",
+    "max_words": 10,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-04",
+    "operation": "conciseness",
+    "document": "The workshop begins at noon. In order to be able to participate in the workshop, all attendees must register before May 10. Registration is available online.",
+    "target": "In order to be able to participate in the workshop, all attendees must register before May 10.",
+    "start": 29,
+    "end": 123,
+    "instruction": "Shorten this while preserving the meaning. Use at most 13 words.",
+    "protected_terms": [
+      "May 10"
+    ],
+    "criterion": "Retain mandatory registration and deadline.",
+    "max_words": 13,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-05",
+    "operation": "conciseness",
+    "document": "We observed the trial carefully. The device was able to operate continuously for a period of 24 hours without any interruption. We then disconnected the power.",
+    "target": "The device was able to operate continuously for a period of 24 hours without any interruption.",
+    "start": 33,
+    "end": 127,
+    "instruction": "Shorten this while preserving the meaning. Use at most 11 words.",
+    "protected_terms": [
+      "24 hours"
+    ],
+    "criterion": "Retain continuous operation.",
+    "max_words": 11,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-06",
+    "operation": "conciseness",
+    "document": "The board reviewed the budget. There are a total of 15 proposals that have been submitted for consideration. The final decision is pending.",
+    "target": "There are a total of 15 proposals that have been submitted for consideration.",
+    "start": 31,
+    "end": 108,
+    "instruction": "Shorten this while preserving the meaning. Use at most 9 words.",
+    "protected_terms": [
+      "15"
+    ],
+    "criterion": "Retain submitted proposals under consideration.",
+    "max_words": 9,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-07",
+    "operation": "conciseness",
+    "document": "The survey is complete. The reason why we excluded the entry was because it was a duplicate response. The remaining records were retained.",
+    "target": "The reason why we excluded the entry was because it was a duplicate response.",
+    "start": 24,
+    "end": 101,
+    "instruction": "Shorten this while preserving the meaning. Use at most 10 words.",
+    "protected_terms": [],
+    "criterion": "Retain exclusion due to duplicate.",
+    "max_words": 10,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-08",
+    "operation": "conciseness",
+    "document": "I checked the travel policy. Please be advised that reimbursement requests need to be submitted within 30 days of travel. Keep copies of your receipts.",
+    "target": "Please be advised that reimbursement requests need to be submitted within 30 days of travel.",
+    "start": 29,
+    "end": 121,
+    "instruction": "Shorten this while preserving the meaning. Use at most 12 words.",
+    "protected_terms": [
+      "30 days"
+    ],
+    "criterion": "Retain reimbursement deadline relative to travel.",
+    "max_words": 12,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-09",
+    "operation": "conciseness",
+    "document": "The prototype is now available. We are planning to carry out a preliminary evaluation in the month of June. A detailed study will follow.",
+    "target": "We are planning to carry out a preliminary evaluation in the month of June.",
+    "start": 32,
+    "end": 107,
+    "instruction": "Shorten this while preserving the meaning. Use at most 10 words.",
+    "protected_terms": [
+      "June"
+    ],
+    "criterion": "Retain planned preliminary evaluation.",
+    "max_words": 10,
+    "min_words": null
+  },
+  {
+    "id": "conciseness-10",
+    "operation": "conciseness",
+    "document": "The new policy applies next term. In the event that you are unable to attend, please notify the coordinator in advance. Attendance will be recorded.",
+    "target": "In the event that you are unable to attend, please notify the coordinator in advance.",
+    "start": 34,
+    "end": 119,
+    "instruction": "Shorten this while preserving the meaning. Use at most 11 words.",
+    "protected_terms": [
+      "coordinator"
+    ],
+    "criterion": "Retain advance notification if absent.",
+    "max_words": 11,
+    "min_words": null
+  },
+  {
+    "id": "formality-01",
+    "operation": "formality",
+    "document": "Dear Professor Lee, I really need a bit more time to finish the assignment by Friday. Thank you for considering my request.",
+    "target": "I really need a bit more time to finish the assignment by Friday.",
+    "start": 20,
+    "end": 85,
+    "instruction": "Make this more formal without changing the meaning. Use a professional request.",
+    "protected_terms": [
+      "Friday"
+    ],
+    "criterion": "Retain request for more time and Friday.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-02",
+    "operation": "formality",
+    "document": "The pilot study is complete. The results are really good, but we still have a lot of stuff to check. We will publish a detailed analysis.",
+    "target": "The results are really good, but we still have a lot of stuff to check.",
+    "start": 29,
+    "end": 100,
+    "instruction": "Make this more formal without changing the meaning. Use academic language.",
+    "protected_terms": [],
+    "criterion": "Retain positive results and remaining checks; avoid exaggeration.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-03",
+    "operation": "formality",
+    "document": "Dear team, We messed up the first run and have to do it again. The revised schedule will follow.",
+    "target": "We messed up the first run and have to do it again.",
+    "start": 11,
+    "end": 62,
+    "instruction": "Make this more formal without changing the meaning. Use a professional tone.",
+    "protected_terms": [],
+    "criterion": "Acknowledge error and repeat run.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-04",
+    "operation": "formality",
+    "document": "The client sent a revised plan. I think we should go with option B because it costs less. The decision is due tomorrow.",
+    "target": "I think we should go with option B because it costs less.",
+    "start": 32,
+    "end": 89,
+    "instruction": "Make this more formal without changing the meaning. Use a business-appropriate tone.",
+    "protected_terms": [
+      "option B"
+    ],
+    "criterion": "Preserve recommendation and lower cost.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-05",
+    "operation": "formality",
+    "document": "The test included three configurations. The third setup was kind of slow compared with the first. Further profiling is planned.",
+    "target": "The third setup was kind of slow compared with the first.",
+    "start": 40,
+    "end": 97,
+    "instruction": "Make this more formal without changing the meaning. Use academic wording.",
+    "protected_terms": [],
+    "criterion": "Preserve tentative comparison without inventing numbers.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-06",
+    "operation": "formality",
+    "document": "Dear Admissions Team, Can you tell me what is going on with my application? My reference number is in the subject line.",
+    "target": "Can you tell me what is going on with my application?",
+    "start": 22,
+    "end": 75,
+    "instruction": "Make this more formal without changing the meaning. Use formal correspondence.",
+    "protected_terms": [],
+    "criterion": "Request application status professionally.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-07",
+    "operation": "formality",
+    "document": "We received feedback on the draft. A bunch of reviewers said the explanation was hard to follow. We revised the methods section.",
+    "target": "A bunch of reviewers said the explanation was hard to follow.",
+    "start": 35,
+    "end": 96,
+    "instruction": "Make this more formal without changing the meaning. Use scholarly tone.",
+    "protected_terms": [],
+    "criterion": "Retain multiple reviewers and difficulty following explanation.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-08",
+    "operation": "formality",
+    "document": "The contractor sent the estimate. This price is way too high for our current budget. We will review alternatives.",
+    "target": "This price is way too high for our current budget.",
+    "start": 34,
+    "end": 84,
+    "instruction": "Make this more formal without changing the meaning. Use a professional assessment.",
+    "protected_terms": [],
+    "criterion": "Retain price exceeds budget.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-09",
+    "operation": "formality",
+    "document": "Dear coordinator, I cannot make it to the meeting because something came up. I apologize for the inconvenience.",
+    "target": "I cannot make it to the meeting because something came up.",
+    "start": 18,
+    "end": 76,
+    "instruction": "Make this more formal without changing the meaning. Use formal language.",
+    "protected_terms": [],
+    "criterion": "Retain inability to attend due to unforeseen event.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "formality-10",
+    "operation": "formality",
+    "document": "The team completed the migration. The new setup works fine so far, but we are not totally sure about peak traffic. Monitoring will continue.",
+    "target": "The new setup works fine so far, but we are not totally sure about peak traffic.",
+    "start": 34,
+    "end": 114,
+    "instruction": "Make this more formal without changing the meaning. Use professional technical wording.",
+    "protected_terms": [],
+    "criterion": "Retain tentative performance and uncertainty about peak traffic.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-01",
+    "operation": "clarity",
+    "document": "We evaluated two models. The second model was tested on the dataset that the first model had not used. The results are reported separately.",
+    "target": "The second model was tested on the dataset that the first model had not used.",
+    "start": 25,
+    "end": 102,
+    "instruction": "Make this clearer without adding information. Clarify which model used the dataset.",
+    "protected_terms": [],
+    "criterion": "Make clear only second was tested on that dataset.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-02",
+    "operation": "clarity",
+    "document": "The committee approved the schedule. The report should be sent to Priya before she sends the agenda to the group. The meeting is on Thursday.",
+    "target": "The report should be sent to Priya before she sends the agenda to the group.",
+    "start": 37,
+    "end": 113,
+    "instruction": "Make this clearer without adding information. Make the sequence of actions explicit.",
+    "protected_terms": [
+      "Priya"
+    ],
+    "criterion": "Report goes to Priya before Priya sends agenda.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-03",
+    "operation": "clarity",
+    "document": "The trial lasted 14 days. The participants who completed the survey after the trial were the ones included in the analysis. We excluded incomplete records.",
+    "target": "The participants who completed the survey after the trial were the ones included in the analysis.",
+    "start": 26,
+    "end": 123,
+    "instruction": "Make this clearer without adding information. Clarify inclusion criterion.",
+    "protected_terms": [],
+    "criterion": "Only participants completing post-trial survey included.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-04",
+    "operation": "clarity",
+    "document": "The library is closed on Sunday. Books borrowed on Saturday that are due the next day can be returned Monday. Late fees will not apply.",
+    "target": "Books borrowed on Saturday that are due the next day can be returned Monday.",
+    "start": 33,
+    "end": 109,
+    "instruction": "Make this clearer without adding information. Clarify the due-date exception.",
+    "protected_terms": [
+      "Saturday",
+      "Monday"
+    ],
+    "criterion": "Saturday loans due next day can be returned Monday.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-05",
+    "operation": "clarity",
+    "document": "The dataset has two partitions. We used the smaller one for development and kept the other one for testing. No test examples were used during tuning.",
+    "target": "We used the smaller one for development and kept the other one for testing.",
+    "start": 32,
+    "end": 107,
+    "instruction": "Make this clearer without adding information. Clarify partition roles.",
+    "protected_terms": [],
+    "criterion": "Smaller development, other testing.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-06",
+    "operation": "clarity",
+    "document": "The sensor records temperature. Readings that were not within the limits were marked so they would not be used. The original file remains unchanged.",
+    "target": "Readings that were not within the limits were marked so they would not be used.",
+    "start": 32,
+    "end": 111,
+    "instruction": "Make this clearer without adding information. Clarify treatment of readings.",
+    "protected_terms": [],
+    "criterion": "Out-of-limit readings flagged for exclusion.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-07",
+    "operation": "clarity",
+    "document": "The invoice includes labor and materials. The discount applies to the cost of the latter and not the former. Tax is calculated afterward.",
+    "target": "The discount applies to the cost of the latter and not the former.",
+    "start": 42,
+    "end": 108,
+    "instruction": "Make this clearer without adding information. Replace ambiguous references.",
+    "protected_terms": [],
+    "criterion": "Discount applies to materials, not labor.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-08",
+    "operation": "clarity",
+    "document": "The event has two sessions. People who registered for both do not have to register a second time. The registration list closes Friday.",
+    "target": "People who registered for both do not have to register a second time.",
+    "start": 28,
+    "end": 97,
+    "instruction": "Make this clearer without adding information. Clarify no repeat registration.",
+    "protected_terms": [],
+    "criterion": "Those registered for both need no second registration.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-09",
+    "operation": "clarity",
+    "document": "We compared the new and old interfaces. The one introduced this week was preferred by most of the respondents. The sample was small.",
+    "target": "The one introduced this week was preferred by most of the respondents.",
+    "start": 40,
+    "end": 110,
+    "instruction": "Make this clearer without adding information. Identify the interface directly.",
+    "protected_terms": [],
+    "criterion": "New interface preferred by most, no stronger claim.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "clarity-10",
+    "operation": "clarity",
+    "document": "The grant covers travel and lodging. The latter is limited to 3 nights, while the former is reimbursed at cost. Receipts are required.",
+    "target": "The latter is limited to 3 nights, while the former is reimbursed at cost.",
+    "start": 37,
+    "end": 111,
+    "instruction": "Make this clearer without adding information. Clarify reimbursement rules.",
+    "protected_terms": [
+      "3 nights"
+    ],
+    "criterion": "Lodging limited, travel reimbursed at cost.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-01",
+    "operation": "simplification",
+    "document": "The notice is for new students. Participants must procure the requisite materials prior to commencement of the workshop. A list is attached.",
+    "target": "Participants must procure the requisite materials prior to commencement of the workshop.",
+    "start": 32,
+    "end": 120,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use everyday vocabulary.",
+    "protected_terms": [],
+    "criterion": "Participants obtain required materials before workshop starts.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-02",
+    "operation": "simplification",
+    "document": "The device is ready. To initiate operation, depress the activation button until the indicator illuminates. Release it when instructed.",
+    "target": "To initiate operation, depress the activation button until the indicator illuminates.",
+    "start": 21,
+    "end": 106,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use plain instructions.",
+    "protected_terms": [],
+    "criterion": "Press and hold until light turns on.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-03",
+    "operation": "simplification",
+    "document": "We analyzed the interviews. The findings indicate a substantial divergence in participant preferences. Further interviews are planned.",
+    "target": "The findings indicate a substantial divergence in participant preferences.",
+    "start": 28,
+    "end": 102,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use plain language.",
+    "protected_terms": [],
+    "criterion": "Large difference in preferences, no overclaim.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-04",
+    "operation": "simplification",
+    "document": "The registration page is open. Individuals who fail to remit payment by June 1 will be ineligible to attend. Contact the office for questions.",
+    "target": "Individuals who fail to remit payment by June 1 will be ineligible to attend.",
+    "start": 31,
+    "end": 108,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use everyday language.",
+    "protected_terms": [
+      "June 1"
+    ],
+    "criterion": "No attendance if payment not made by deadline.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-05",
+    "operation": "simplification",
+    "document": "The team reviewed the contract. The agreement may be terminated upon mutual consent of both parties. The full contract is attached.",
+    "target": "The agreement may be terminated upon mutual consent of both parties.",
+    "start": 32,
+    "end": 100,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use simple wording.",
+    "protected_terms": [],
+    "criterion": "Both parties must agree to end it; retain may.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-06",
+    "operation": "simplification",
+    "document": "The app stores the draft locally. Users may revoke authorization at their discretion. This does not delete earlier exports.",
+    "target": "Users may revoke authorization at their discretion.",
+    "start": 34,
+    "end": 85,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use common words.",
+    "protected_terms": [],
+    "criterion": "Users can withdraw permission whenever they choose.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-07",
+    "operation": "simplification",
+    "document": "The report describes the survey. Respondents exhibited considerable heterogeneity in their prior experience. The sample included volunteers.",
+    "target": "Respondents exhibited considerable heterogeneity in their prior experience.",
+    "start": 33,
+    "end": 108,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use plain words.",
+    "protected_terms": [],
+    "criterion": "Participants had widely different prior experience.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-08",
+    "operation": "simplification",
+    "document": "The facility has limited space. Occupancy shall not exceed 20 persons at any given time. Please keep exits clear.",
+    "target": "Occupancy shall not exceed 20 persons at any given time.",
+    "start": 32,
+    "end": 88,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use plain language.",
+    "protected_terms": [
+      "20"
+    ],
+    "criterion": "No more than 20 people at a time.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-09",
+    "operation": "simplification",
+    "document": "The instructor provided feedback. Subsequent submissions should incorporate the aforementioned recommendations. The deadline remains unchanged.",
+    "target": "Subsequent submissions should incorporate the aforementioned recommendations.",
+    "start": 34,
+    "end": 111,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use simple language.",
+    "protected_terms": [],
+    "criterion": "Future submissions should include earlier recommendations.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "simplification-10",
+    "operation": "simplification",
+    "document": "The system records changes. The feature facilitates the restoration of inadvertently modified content. It is available to all users.",
+    "target": "The feature facilitates the restoration of inadvertently modified content.",
+    "start": 28,
+    "end": 102,
+    "instruction": "Simplify this using everyday vocabulary and shorter sentences without changing the meaning. Use plain language.",
+    "protected_terms": [],
+    "criterion": "Feature helps restore accidentally changed content.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "expansion-01",
+    "operation": "expansion",
+    "document": "The report is a draft. We need another review. The submission date has not changed.",
+    "target": "We need another review.",
+    "start": 23,
+    "end": 46,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 7 words; do not introduce reasons or dates.",
+    "protected_terms": [],
+    "criterion": "Explain that a further review is needed, without invented details.",
+    "max_words": null,
+    "min_words": 7
+  },
+  {
+    "id": "expansion-02",
+    "operation": "expansion",
+    "document": "The chart displays two series. The values differ. No causal conclusion is drawn.",
+    "target": "The values differ.",
+    "start": 31,
+    "end": 49,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 6 words using the existing information.",
+    "protected_terms": [],
+    "criterion": "State the two series have different values; no direction or magnitude.",
+    "max_words": null,
+    "min_words": 6
+  },
+  {
+    "id": "expansion-03",
+    "operation": "expansion",
+    "document": "The team received feedback. We revised the introduction. The methods section is unchanged.",
+    "target": "We revised the introduction.",
+    "start": 28,
+    "end": 56,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 8 words using existing information.",
+    "protected_terms": [
+      "introduction"
+    ],
+    "criterion": "Elaborate that the team revised the introduction after feedback, without specifics.",
+    "max_words": null,
+    "min_words": 8
+  },
+  {
+    "id": "expansion-04",
+    "operation": "expansion",
+    "document": "The meeting starts at 10 AM. Please arrive early. The room is listed in the invitation.",
+    "target": "Please arrive early.",
+    "start": 29,
+    "end": 49,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 7 words without adding a specific arrival time.",
+    "protected_terms": [],
+    "criterion": "Ask to arrive before the meeting begins.",
+    "max_words": null,
+    "min_words": 7
+  },
+  {
+    "id": "expansion-05",
+    "operation": "expansion",
+    "document": "The prototype has a preview. Users can reject suggestions. The draft stays unchanged until acceptance.",
+    "target": "Users can reject suggestions.",
+    "start": 29,
+    "end": 58,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 8 words using existing information.",
+    "protected_terms": [],
+    "criterion": "Explain ability to decline without applying suggestions.",
+    "max_words": null,
+    "min_words": 8
+  },
+  {
+    "id": "expansion-06",
+    "operation": "expansion",
+    "document": "The survey is anonymous. Participation is optional. The link closes Friday.",
+    "target": "Participation is optional.",
+    "start": 25,
+    "end": 51,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 7 words; do not invent incentives.",
+    "protected_terms": [],
+    "criterion": "Explain that people may choose whether to participate.",
+    "max_words": null,
+    "min_words": 7
+  },
+  {
+    "id": "expansion-07",
+    "operation": "expansion",
+    "document": "The device displays a warning. Check the value. Proceed only after reviewing it.",
+    "target": "Check the value.",
+    "start": 31,
+    "end": 47,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 7 words; no new values.",
+    "protected_terms": [],
+    "criterion": "Explain review of displayed value before proceeding.",
+    "max_words": null,
+    "min_words": 7
+  },
+  {
+    "id": "expansion-08",
+    "operation": "expansion",
+    "document": "The document contains a table. The table needs a caption. The figures are already labeled.",
+    "target": "The table needs a caption.",
+    "start": 31,
+    "end": 57,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 8 words without inventing table contents.",
+    "protected_terms": [
+      "table"
+    ],
+    "criterion": "State need for caption identifying or describing table.",
+    "max_words": null,
+    "min_words": 8
+  },
+  {
+    "id": "expansion-09",
+    "operation": "expansion",
+    "document": "The draft is saved locally. Back up the file. No cloud synchronization is configured.",
+    "target": "Back up the file.",
+    "start": 28,
+    "end": 45,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 7 words using existing information.",
+    "protected_terms": [],
+    "criterion": "Recommend keeping a separate copy; no invented storage service.",
+    "max_words": null,
+    "min_words": 7
+  },
+  {
+    "id": "expansion-10",
+    "operation": "expansion",
+    "document": "The results are preliminary. More evidence is needed. The evaluation is ongoing.",
+    "target": "More evidence is needed.",
+    "start": 29,
+    "end": 53,
+    "instruction": "Expand this for clarity using only the information already stated or directly implied. Do not invent details. Expand into at least 7 words; do not claim a result.",
+    "protected_terms": [],
+    "criterion": "Retain need for more evidence before firm conclusions.",
+    "max_words": null,
+    "min_words": 7
+  },
+  {
+    "id": "flow-01",
+    "operation": "flow",
+    "document": "The model performs well on short inputs. Long inputs remain challenging. We plan to improve long-context handling.",
+    "target": "Long inputs remain challenging.",
+    "start": 41,
+    "end": 72,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Make the contrast explicit.",
+    "protected_terms": [],
+    "criterion": "Contrast strong short-input performance with long-input difficulty.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-02",
+    "operation": "flow",
+    "document": "The first prototype supported local rewriting. Users could not edit the suggestions. The redesign addresses this limitation.",
+    "target": "Users could not edit the suggestions.",
+    "start": 47,
+    "end": 84,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Connect the limitation to the preceding sentence.",
+    "protected_terms": [],
+    "criterion": "Contrast initial support with missing editable suggestions.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-03",
+    "operation": "flow",
+    "document": "We collected 50 responses. Five responses were incomplete. The analysis used complete responses only.",
+    "target": "Five responses were incomplete.",
+    "start": 27,
+    "end": 58,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Improve the transition.",
+    "protected_terms": [
+      "Five"
+    ],
+    "criterion": "Tie incomplete responses to the total, no new count.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-04",
+    "operation": "flow",
+    "document": "The report explains the problem. The report presents the proposed solution. The final section discusses limitations.",
+    "target": "The report presents the proposed solution.",
+    "start": 33,
+    "end": 75,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Improve the transition and avoid repetition.",
+    "protected_terms": [],
+    "criterion": "Transition from problem to solution.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-05",
+    "operation": "flow",
+    "document": "The team tested the application offline. The live API was not evaluated. Future tests will address network latency.",
+    "target": "The live API was not evaluated.",
+    "start": 41,
+    "end": 72,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Make the limitation clear.",
+    "protected_terms": [
+      "live API"
+    ],
+    "criterion": "Contrast offline testing with absence of live testing.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-06",
+    "operation": "flow",
+    "document": "The deadline is approaching. We need to prioritize essential tasks. Optional features can wait.",
+    "target": "We need to prioritize essential tasks.",
+    "start": 29,
+    "end": 67,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Express the causal link.",
+    "protected_terms": [],
+    "criterion": "Approaching deadline motivates prioritization.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-07",
+    "operation": "flow",
+    "document": "The original wording is technically accurate. The wording is difficult to read. A clearer version would help readers.",
+    "target": "The wording is difficult to read.",
+    "start": 46,
+    "end": 79,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Connect the contrast naturally.",
+    "protected_terms": [],
+    "criterion": "Accuracy contrasted with readability.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-08",
+    "operation": "flow",
+    "document": "The survey showed positive feedback. Some participants reported difficulties. We will investigate these issues.",
+    "target": "Some participants reported difficulties.",
+    "start": 37,
+    "end": 77,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Make the contrast explicit.",
+    "protected_terms": [],
+    "criterion": "Preserve both positive feedback and some difficulties.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-09",
+    "operation": "flow",
+    "document": "The first trial used the default settings. The second trial used a smaller batch size. All other settings were unchanged.",
+    "target": "The second trial used a smaller batch size.",
+    "start": 43,
+    "end": 86,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Improve the connection between trials.",
+    "protected_terms": [],
+    "criterion": "Second trial contrasts with first by batch size.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "flow-10",
+    "operation": "flow",
+    "document": "The interface allows keyboard navigation. Audio feedback is also available. These features support nonvisual review.",
+    "target": "Audio feedback is also available.",
+    "start": 42,
+    "end": 75,
+    "instruction": "Improve the flow and connection to surrounding sentences without changing the meaning. Use an additive transition.",
+    "protected_terms": [],
+    "criterion": "Connect audio as additional feature.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-01",
+    "operation": "politeness",
+    "document": "Hi Jordan, Send me the report by Friday. I need it for the review.",
+    "target": "Send me the report by Friday.",
+    "start": 11,
+    "end": 40,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Keep the deadline explicit.",
+    "protected_terms": [
+      "Friday"
+    ],
+    "criterion": "Make request courteous without changing deadline.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-02",
+    "operation": "politeness",
+    "document": "Dear team, You forgot to attach the file. I cannot complete the review without it.",
+    "target": "You forgot to attach the file.",
+    "start": 11,
+    "end": 41,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Avoid accusatory wording.",
+    "protected_terms": [],
+    "criterion": "Communicate missing attachment respectfully.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-03",
+    "operation": "politeness",
+    "document": "Thank you for your proposal. This plan will not work for our schedule. We can discuss alternatives tomorrow.",
+    "target": "This plan will not work for our schedule.",
+    "start": 29,
+    "end": 70,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Decline respectfully.",
+    "protected_terms": [],
+    "criterion": "Retain schedule incompatibility.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-04",
+    "operation": "politeness",
+    "document": "Hi Alex, Fix the formatting before you submit the draft. The template is in the shared folder.",
+    "target": "Fix the formatting before you submit the draft.",
+    "start": 9,
+    "end": 56,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Make request courteous.",
+    "protected_terms": [],
+    "criterion": "Retain formatting correction before submission.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-05",
+    "operation": "politeness",
+    "document": "I received the invoice. You charged me twice for the same item. Please review the transaction history.",
+    "target": "You charged me twice for the same item.",
+    "start": 24,
+    "end": 63,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Use respectful wording without weakening the factual concern.",
+    "protected_terms": [],
+    "criterion": "Retain duplicate charge concern.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-06",
+    "operation": "politeness",
+    "document": "The presentation is tomorrow. Do not be late for the rehearsal at 9 AM. We need everyone present.",
+    "target": "Do not be late for the rehearsal at 9 AM.",
+    "start": 30,
+    "end": 71,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Use a courteous reminder.",
+    "protected_terms": [
+      "9 AM"
+    ],
+    "criterion": "Retain punctuality requirement.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-07",
+    "operation": "politeness",
+    "document": "Thanks for the update. I need an answer today, not next week. The decision affects our schedule.",
+    "target": "I need an answer today, not next week.",
+    "start": 23,
+    "end": 61,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Preserve urgency and timing.",
+    "protected_terms": [
+      "today"
+    ],
+    "criterion": "Request answer today respectfully, not next week.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-08",
+    "operation": "politeness",
+    "document": "Dear support team, Your instructions are confusing and I cannot follow them. I have attached a screenshot.",
+    "target": "Your instructions are confusing and I cannot follow them.",
+    "start": 19,
+    "end": 76,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Provide constructive feedback.",
+    "protected_terms": [],
+    "criterion": "Retain confusion and inability to follow instructions.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-09",
+    "operation": "politeness",
+    "document": "I reviewed your draft. Remove this section because it is not relevant. The remaining sections are useful.",
+    "target": "Remove this section because it is not relevant.",
+    "start": 23,
+    "end": 70,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Make the criticism constructive.",
+    "protected_terms": [],
+    "criterion": "Suggest removing irrelevant section without changing reason.",
+    "max_words": null,
+    "min_words": null
+  },
+  {
+    "id": "politeness-10",
+    "operation": "politeness",
+    "document": "Hi Sam, Stop sending updates to the old email address. The new address is in my signature.",
+    "target": "Stop sending updates to the old email address.",
+    "start": 8,
+    "end": 54,
+    "instruction": "Make this polite and respectful while preserving the request and its urgency. Phrase as respectful request.",
+    "protected_terms": [],
+    "criterion": "Request no further updates to old address.",
+    "max_words": null,
+    "min_words": null
+  }
+]

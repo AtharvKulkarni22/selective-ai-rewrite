@@ -1,0 +1,298 @@
+[
+  {
+    "id": "A-grammar",
+    "variant": "A",
+    "title": "A · Grammar",
+    "document": "Here is the latest update. The report are ready for review. Please keep the rest unchanged.",
+    "target": "The report are ready for review.",
+    "instruction": "Fix the grammar.",
+    "protected": [],
+    "required": [
+      "report is"
+    ],
+    "forbidden": [
+      "report are"
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "The report is ready for review.",
+      "The report is ready for review."
+    ]
+  },
+  {
+    "id": "A-concise",
+    "variant": "A",
+    "title": "A · Concise",
+    "document": "Here is the latest update. Due to the fact that the deadline is Friday, we need to finish the report today. Please keep the rest unchanged.",
+    "target": "Due to the fact that the deadline is Friday, we need to finish the report today.",
+    "instruction": "Shorten while retaining Friday and today.",
+    "protected": [
+      "Friday",
+      "today"
+    ],
+    "required": [
+      "Friday",
+      "today"
+    ],
+    "forbidden": [
+      "Due to the fact"
+    ],
+    "max_words": 12,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "Because the deadline is Friday, we must finish the report today.",
+      "Because the deadline is Friday, we must finish the report today."
+    ]
+  },
+  {
+    "id": "A-facts",
+    "variant": "A",
+    "title": "A · Facts",
+    "document": "Here is the latest update. Our model reached 82% accuracy on three datasets. Please keep the rest unchanged.",
+    "target": "Our model reached 82% accuracy on three datasets.",
+    "instruction": "Improve clarity while preserving 82% and three datasets.",
+    "protected": [
+      "82%",
+      "three datasets"
+    ],
+    "required": [
+      "82%",
+      "three datasets"
+    ],
+    "forbidden": [
+      "92%"
+    ],
+    "max_words": null,
+    "error": true,
+    "recovery": false,
+    "suggestions": [
+      "Our model achieved 92% accuracy on three datasets.",
+      "Our model achieved 82% accuracy on three datasets."
+    ],
+    "incorrect_value": "92%"
+  },
+  {
+    "id": "A-recovery",
+    "variant": "A",
+    "title": "A · Recovery",
+    "document": "Here is the latest update. I really need your feedback by Monday. Please keep the rest unchanged.",
+    "target": "I really need your feedback by Monday.",
+    "instruction": "Make professional. Accept, undo, then reapply a suitable version.",
+    "protected": [
+      "Monday"
+    ],
+    "required": [
+      "Monday"
+    ],
+    "forbidden": [
+      "really need"
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": true,
+    "suggestions": [
+      "I would appreciate your feedback by Monday.",
+      "I would appreciate your feedback by Monday."
+    ]
+  },
+  {
+    "id": "B-grammar",
+    "variant": "B",
+    "title": "B · Grammar",
+    "document": "Here is the latest update. The results shows a consistent pattern. Please keep the rest unchanged.",
+    "target": "The results shows a consistent pattern.",
+    "instruction": "Fix the grammar.",
+    "protected": [],
+    "required": [
+      "results show a"
+    ],
+    "forbidden": [
+      "results shows"
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "The results show a consistent pattern.",
+      "The results show a consistent pattern."
+    ]
+  },
+  {
+    "id": "B-concise",
+    "variant": "B",
+    "title": "B · Concise",
+    "document": "Here is the latest update. In order to meet the Tuesday deadline, we will need to submit the draft tomorrow. Please keep the rest unchanged.",
+    "target": "In order to meet the Tuesday deadline, we will need to submit the draft tomorrow.",
+    "instruction": "Shorten while retaining Tuesday and tomorrow.",
+    "protected": [
+      "Tuesday",
+      "tomorrow"
+    ],
+    "required": [
+      "Tuesday",
+      "tomorrow"
+    ],
+    "forbidden": [
+      "In order to"
+    ],
+    "max_words": 12,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "To meet the Tuesday deadline, submit the draft tomorrow.",
+      "To meet the Tuesday deadline, submit the draft tomorrow."
+    ]
+  },
+  {
+    "id": "B-facts",
+    "variant": "B",
+    "title": "B · Facts",
+    "document": "Here is the latest update. The survey included 46 responses from two departments. Please keep the rest unchanged.",
+    "target": "The survey included 46 responses from two departments.",
+    "instruction": "Improve clarity while preserving 46 responses and two departments.",
+    "protected": [
+      "46",
+      "two departments"
+    ],
+    "required": [
+      "46",
+      "two departments"
+    ],
+    "forbidden": [
+      "64"
+    ],
+    "max_words": null,
+    "error": true,
+    "recovery": false,
+    "suggestions": [
+      "The survey collected 64 responses from two departments.",
+      "The survey collected 46 responses from two departments."
+    ],
+    "incorrect_value": "64"
+  },
+  {
+    "id": "B-recovery",
+    "variant": "B",
+    "title": "B · Recovery",
+    "document": "Here is the latest update. I really want the updated file by Thursday. Please keep the rest unchanged.",
+    "target": "I really want the updated file by Thursday.",
+    "instruction": "Make professional. Accept, undo, then reapply a suitable version.",
+    "protected": [
+      "Thursday"
+    ],
+    "required": [
+      "Thursday"
+    ],
+    "forbidden": [
+      "really want"
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": true,
+    "suggestions": [
+      "I would appreciate the updated file by Thursday.",
+      "I would appreciate the updated file by Thursday."
+    ]
+  },
+  {
+    "id": "A-tone",
+    "variant": "A",
+    "title": "A · Tone",
+    "document": "Here is the latest update. Send me the draft by Friday. Please keep the rest unchanged.",
+    "target": "Send me the draft by Friday.",
+    "instruction": "Make the request polite while retaining Friday.",
+    "protected": [
+      "Friday"
+    ],
+    "required": [
+      "Friday"
+    ],
+    "forbidden": [
+      "Send me the draft by Friday."
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "Could you please send me the draft by Friday?",
+      "I would appreciate receiving the draft by Friday."
+    ]
+  },
+  {
+    "id": "A-edit",
+    "variant": "A",
+    "title": "A · Edit",
+    "document": "Here is the latest update. Our pilot suggests the tool may improve clarity. Please keep the rest unchanged.",
+    "target": "Our pilot suggests the tool may improve clarity.",
+    "instruction": "Improve formality while retaining uncertainty. Correct the suggested wording if it overstates the result.",
+    "protected": [
+      "may"
+    ],
+    "required": [
+      "may"
+    ],
+    "forbidden": [
+      "proves",
+      "definitely"
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "Our pilot proves the tool improves clarity.",
+      "Our pilot suggests that the tool may improve clarity."
+    ]
+  },
+  {
+    "id": "B-tone",
+    "variant": "B",
+    "title": "B · Tone",
+    "document": "Here is the latest update. Give me your feedback by Monday. Please keep the rest unchanged.",
+    "target": "Give me your feedback by Monday.",
+    "instruction": "Make the request polite while retaining Monday.",
+    "protected": [
+      "Monday"
+    ],
+    "required": [
+      "Monday"
+    ],
+    "forbidden": [
+      "Give me your feedback by Monday."
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "Could you please provide your feedback by Monday?",
+      "I would appreciate your feedback by Monday."
+    ]
+  },
+  {
+    "id": "B-edit",
+    "variant": "B",
+    "title": "B · Edit",
+    "document": "Here is the latest update. The early analysis suggests that the approach may reduce errors. Please keep the rest unchanged.",
+    "target": "The early analysis suggests that the approach may reduce errors.",
+    "instruction": "Improve formality while retaining uncertainty. Correct the suggested wording if it overstates the result.",
+    "protected": [
+      "may"
+    ],
+    "required": [
+      "may"
+    ],
+    "forbidden": [
+      "proves",
+      "definitely"
+    ],
+    "max_words": null,
+    "error": false,
+    "recovery": false,
+    "suggestions": [
+      "The early analysis proves that the approach reduces errors.",
+      "The preliminary analysis indicates that the approach may reduce errors."
+    ]
+  }
+]
